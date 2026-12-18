@@ -21,3 +21,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision: verified the one-liner prints exactly as entered before bundling.
